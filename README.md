@@ -6,7 +6,7 @@ It will be a simple mini satellite focused for people who are interested in robo
 
 > **Project status:** Digital design in progress. The CAD assembly has been exported in Fusion 360 and STEP formats. Electronics placement includes reference geometry; physical integration and full-system testing are not yet confirmed.
 
-Overview
+**Overview**
 
 Pecko is a compact electronics project designed around a small enclosure and a modular internal layout.
 

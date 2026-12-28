@@ -2,161 +2,122 @@
 My own small pocketqube wich can be used with other modules like a camera, gyroscope, air quality sensor, or its own rover.
 It will be a simple mini satellite focused for people who are interested in robotics or that want a base for modularity and to study the basics for aerospace.
 
-# Pecko — Tier 1
+# Pecko Tier 1
 
-> **Project status:** Digital design in progress. The CAD assembly has been exported in Fusion 360 and STEP formats. Electronics placement includes reference geometry; physical integration and full-system testing are not yet confirmed.
+**A modular PocketQube-inspired electronics and structural prototype.**
 
-**Overview**
+Pecko is a small modular aerospace-oriented project designed to integrate electronic components, sensors and a compact structural enclosure.
 
-Pecko is a compact electronics project designed around a small enclosure and a modular internal layout.
+The project focuses on mechanical design, component integration and future testing.
 
-This repository documents the mechanical design, intended electronics, firmware development and remaining validation tasks.
+## Project Overview
 
-The current submission focuses on the Tier 1 design.
+The current design includes:
+- A custom 3D-printed structural enclosure.
+- Mounting points and supports for electronic components.
+- An OLED display mounting system.
+- Solar panel mounting positions.
+- Space reserved for the electronics, battery and wiring.
 
-## Mechanical Design
+## CAD Design
 
-The assembly was designed using Autodesk Fusion 360.
+The mechanical design was created using **Autodesk Fusion 360**.
 
-- Editable Fusion 360 source: `CAD/Pecko_Assembly.f3d`
-- Complete STEP assembly: `CAD/Pecko_Assembly.step`
-- Individual STEP files: mechanical parts designed for Pecko.
+The repository includes:
+- `Pecko.f3d` – Editable Fusion 360 project.
+- `Pecko ASSEMBLY FINAL.step` – Exported 3D assembly.
 
-Electronic components shown in the CAD include approximate reference geometry to communicate their intended placement and dimensions.
+Some electronic components are represented using simplified reference geometry to demonstrate their approximate dimensions and placement.
 
-### CAD Views
+### Design Views
 
-**Top / Layout View**
+**View 1 – Initial component layout**
 
+![Pecko CAD view 1](images/Captura%20de%20pantalla%202026-12-28%20221813.png)
 
+**View 2 – Structural design**
 
-**Front View**
+![Pecko CAD view 2](images/Captura%20de%20pantalla%202026-12-28%20221821.png)
 
+**View 3 – Component arrangement**
 
+![Pecko CAD view 3](images/Captura%20de%20pantalla%202026-12-28%20221828.png)
 
-**Rear View**
+**View 4 – Assembly design**
 
+![Pecko CAD view 4](images/Captura%20de%20pantalla%202026-12-28%20222701.png)
 
+**View 5 – Mechanical structure**
 
-**Exploded View**
+![Pecko CAD view 5](images/Captura%20de%20pantalla%202026-12-28%20222941.png)
 
+**View 6 – Assembly detail**
 
+![Pecko CAD view 6](images/Captura%20de%20pantalla%202026-12-28%20224420.png)
 
-**Additional Assembly View**
+**View 7 – Component integration**
 
+![Pecko CAD view 7](images/Captura%20de%20pantalla%202026-12-28%20224426.png)
 
+**View 8 – Structural overview**
 
-## Electronics
+![Pecko CAD view 8](images/Captura%20de%20pantalla%202026-12-28%20224430.png)
 
-<WritingBlock id="62841" variant="document"># Pecko — Tier 1
+**View 9 – Additional assembly view**
 
-> **Project status:** Digital design in progress. The CAD assembly has been exported in Fusion 360 and STEP formats. Electronics placement includes reference geometry; physical integration and full-system testing are not yet confirmed.
+![Pecko CAD view 9](images/Captura%20de%20pantalla%202026-12-28%20224436.png)
 
-## Overview
+**View 10 – Final CAD overview**
 
-Pecko is a compact electronics project designed around a small enclosure and a modular internal layout.
-
-This repository documents the mechanical design, intended electronics, firmware development and remaining validation tasks.
-
-The current submission focuses on the Tier 1 design.
-
-## Mechanical Design
-
-The assembly was designed using Autodesk Fusion 360.
-
-- Editable Fusion 360 source: `CAD/Pecko_Assembly.f3d`
-- Complete STEP assembly: `CAD/Pecko_Assembly.step`
-- Individual STEP files: mechanical parts designed for Pecko.
-
-Electronic components shown in the CAD include approximate reference geometry to communicate their intended placement and dimensions.
-
-### CAD Views
-
-**Top / Layout View**
-
-
-
-**Front View**
-
-
-
-**Rear View**
-
-
-
-**Exploded View**
-
-
-
-**Additional Assembly View**
-
-
+![Pecko CAD view 10](images/Captura%20de%20pantalla%202026-12-28%20224443.png)
 
 ## Electronics
 
-The intended Tier 1 electronics include:
+The planned electronics include:
 
-| Component | Purpose | Status |
-|---|---|---|
-| Seeed XIAO ESP32-S3 | Main microcontroller | Planned |
-| MPU6050 GY-521 | Accelerometer and gyroscope | Planned |
-| DHT11 | Temperature and humidity sensing | Test firmware available |
-| OLED display | Display output | Previous tests available |
-| 1S LiPo 500 mAh | Portable power | Provisional selection |
-| Solar panels | Part of the mechanical concept | Electrical integration pending |
+- Seeed Studio XIAO ESP32-S3.
+- MPU6050 accelerometer and gyroscope.
+- DHT11 temperature and humidity sensor.
+- OLED display.
+- LiPo battery.
 
-Exact component variants and dimensions must be confirmed before manufacturing.
+Some components are currently represented by approximate reference models. Their final positioning and integration will be refined during development.
 
-## Wiring and Electrical Design
+## Bill of Materials (BOM)
 
-The wiring diagram and final pin assignment are still being prepared.
+The Bill of Materials will document the electronic and mechanical components used in the project.
 
-The OLED and MPU6050 are intended to share the I²C bus. The DHT11 uses a separate digital data pin.
-
-Final connections, voltage compatibility and battery wiring must be verified against the actual components.
+A complete component list and purchase references will be added as the design progresses.
 
 ## Firmware
 
-- OLED and DHT11: previous test firmware available.
-- MPU6050: separate test firmware planned.
-- Full integration: pending hardware validation.
+The firmware is intended to manage the sensors and electronic components through the XIAO ESP32-S3.
 
-Untested functionality will be identified as such.
+Firmware development and hardware testing are still in progress.
 
-## Bill of Materials
+## Current Project Status
 
-The BOM will be provided as a separate CSV file.
+**Completed:**
+- Initial mechanical CAD design.
+- Structural enclosure and mounting features.
+- Electronic component reference placement.
+- Fusion 360 native project saved.
+- STEP assembly exported and checked.
+- Initial design documentation.
 
-It will include component descriptions, quantities, supplier links and prices where available.
-
-Unconfirmed components will be marked as provisional.
-
-## Current Status
-
-### Completed
-- Mechanical enclosure design.
-- Fusion 360 assembly.
-- STEP assembly export.
-- Reference geometry for electronic component placement.
-- CAD screenshots and documentation.
-
-### In Progress
-- Final BOM and component selection.
-- Electrical wiring diagram.
-- MPU6050 firmware.
-- Electronics integration.
-- Physical assembly and testing.
-
-## How to Open the CAD
-
-1. Open the `.f3d` file using Autodesk Fusion 360.
-2. Alternatively, import the `.step` file into a compatible CAD application.
-3. Inspect the component positions and mechanical layout.
+**In Progress:**
+- Final component integration.
+- Bill of Materials documentation.
+- Wiring documentation.
+- Sensor firmware.
+- Hardware testing and validation.
 
 ## Notes
 
-The current repository represents the digital design stage of Pecko.
+The current CAD assembly represents the intended component layout and mechanical concept.
 
-Approximate electronic reference models are not exact manufacturer models. Physical dimensions, wiring, power requirements and component compatibility must be verified before final assembly.
+Reference models and preliminary dimensions are not yet considered final manufacturing specifications. Physical fit, wiring clearance and electrical functionality still require validation.
 
-The project is not yet claimed to be physically built or fully validated.
+## License
+
+License information will be added when finalized.
